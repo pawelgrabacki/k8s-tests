@@ -1,5 +1,3 @@
-# Devlog
-
 ## 2026-09-05 
 
 - Created deployment and service for testing purposes and it worked somehow
